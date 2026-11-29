@@ -26,7 +26,7 @@ export default async (req) => {
         title: 'MedCards — Acceso completo (30 días)',
         quantity: 1,
         currency_id: 'ARS',
-        unit_price: Number(process.env.MC_PRICE_ARS || 15000),
+        unit_price: Number(process.env.MC_PRICE_ARS || 25000),
       },
     ],
     back_urls: {
